@@ -1,0 +1,5 @@
+{
+  "name": "TOTO Weighted Number Generator",
+  "description": "An application that visualizes the frequency of historical TOTO lottery numbers and generates a new set of numbers based on weighted probability, favoring more frequently drawn numbers.",
+  "requestFramePermissions": []
+}
